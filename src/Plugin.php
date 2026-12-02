@@ -17,6 +17,7 @@ use b10k\componentcheck\services\TestRunner;
 use b10k\componentcheck\services\UsageDiscovery;
 use b10k\componentcheck\variables\ComponentCheckVariable;
 use Craft;
+use CraftCms\Cms\Cms;
 use craft\base\Model;
 use craft\base\Plugin as BasePlugin;
 use craft\helpers\App;
@@ -220,6 +221,6 @@ class Plugin extends BasePlugin
 
     private function allowAdminChanges(): bool
     {
-        return (bool)Craft::$app->getConfig()->getGeneral()->allowAdminChanges;
+        return (bool)Cms::config()->allowAdminChanges;
     }
 }

@@ -3,6 +3,11 @@
 All notable changes to Component Check are documented here. This project
 adheres to [Semantic Versioning](https://semver.org).
 
+## 6.0.0-beta.2 - 2026-12-02
+
+### Changed
+- Reads general config with `Cms::config()` instead of the Yii2 adapter's deprecated `Craft::$app->getConfig()->getGeneral()`.
+
 ## 6.0.0-beta.1 - 2026-11-23
 
 Version numbers now follow Craft: **6.x is for Craft 6**, the 1.x line stays
